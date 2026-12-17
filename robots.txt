@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://miheicool68-droid.github.io/sitemap.xml
+Sitemap: https://optimizacia-proizvodstva.github.io/sitemap.xml
